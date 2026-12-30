@@ -1,0 +1,120 @@
+{
+  "_about": [
+    "Settings for this site. Names starting with _ are notes; the theme ignores them.",
+    "Every available setting is listed. Keep double quotes and no comma after the last item."
+  ],
+  "_costs": "What can cost money and how to keep it at $0: see COSTS.md in the chalkline-theme repo.",
+  "_url": "Public site address, for example https://www.nadescafe.com.",
+  "url": "https://www.nadescafe.com",
+  "_name": "Site name shown in header, footer, and browser tab.",
+  "name": "My Site",
+  "_headline": "Large heading on the home page.",
+  "headline": "Your headline here.",
+  "_intro": "Sentence under the headline; also the default search description.",
+  "intro": "One sentence saying what this site is about.",
+  "_author": "Optional author name for share cards. Empty uses the site name.",
+  "author": "",
+  "_image": "Optional default share-card image path. Empty means none.",
+  "image": "",
+  "_favicon": "Optional favicon path. Empty means none.",
+  "favicon": "",
+  "_look": "Design set: professional, warm, or accessible.",
+  "look": "professional",
+  "_style": "Optional design overrides as CSS variables. {} means none.",
+  "style": {},
+  "_nav": "Header menu links, left to right: label + href.",
+  "nav": [
+    {
+      "label": "Articles",
+      "href": "/articles/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "_footer": "Footer legal text and links. links may be [] for none.",
+  "footer": {
+    "legal": "All rights reserved.",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  "_markLinksToOtherWebsitesWithArrow": "true adds ↗ to links to other websites. Default true.",
+  "markLinksToOtherWebsitesWithArrow": true,
+  "_home": "Home page blocks in order: featured, topics, carousel, tagCloud, latest.",
+  "home": {
+    "sections": [
+      "featured",
+      "topics",
+      "latest"
+    ],
+    "carousel": {
+      "title": "Explore",
+      "count": 10,
+      "order": "random"
+    },
+    "tagCloud": {
+      "title": "Popular tags",
+      "count": 30
+    }
+  },
+  "_latestArticleCountOnHomePage": "Articles under Latest on the home page. Default 12.",
+  "latestArticleCountOnHomePage": 4,
+  "_archive": "All-articles page heading and introduction.",
+  "archive": {
+    "title": "Articles",
+    "intro": ""
+  },
+  "_tagCloud": "Tags page heading and introduction.",
+  "tagCloud": {
+    "title": "Tags",
+    "intro": ""
+  },
+  "_showArticleCountsBesideTopics": "true shows counts like privacy (7). Default true.",
+  "showArticleCountsBesideTopics": true,
+  "_showReadingTime": "true shows “4 min read”. Default true.",
+  "showReadingTime": true,
+  "_showRelatedArticles": "true shows related articles under each article. Default true.",
+  "showRelatedArticles": true,
+  "_relatedArticleCount": "How many related articles to show. Default 3.",
+  "relatedArticleCount": 3,
+  "_showOlderAndNewerArticleLinks": "true shows older/newer links under each article. Default true.",
+  "showOlderAndNewerArticleLinks": true,
+  "_routes": "Web-address folders. Changing these breaks existing links.",
+  "routes": {
+    "posts": "post",
+    "categories": "post/category",
+    "tags": "post/tag",
+    "tagCloud": "tags",
+    "archive": "articles"
+  },
+  "_redirects": "Old address -> new address forwards. {} means none.",
+  "redirects": {},
+  "_brokenLinksWithinThisSite": "Broken internal links at build time: fail, warn, or off. Default fail.",
+  "brokenLinksWithinThisSite": "fail",
+  "_checkLinksToOtherWebsites": "Monthly report on links to other websites: warn or off. Default warn.",
+  "checkLinksToOtherWebsites": "warn",
+  "_siteSetupCheckWarnings": "Setup-check warnings in the build check: warn, fail, or off. Default warn.",
+  "siteSetupCheckWarnings": "warn",
+  "_productionBranch": "Branch that publishes the live site. Default main.",
+  "productionBranch": "main",
+  "_themeUpdates": "Weekly theme update: pull-request, merge-automatically, or off. Default pull-request.",
+  "themeUpdates": "pull-request",
+  "_wordpressImport": "One-time WordPress import settings. Delete if never importing.",
+  "wordpressImport": {
+    "wordpressSiteAddress": "https://www.nadescafe.com",
+    "extraWordpressApiAddresses": [],
+    "pageSlugsToImportAsPages": [
+      "about",
+      "contact"
+    ]
+  }
+}

@@ -9,7 +9,7 @@
   "_name": "Site name shown in header, footer, and browser tab.",
   "name": "Nadescafe",
   "_headline": "Large heading on the home page.",
-  "headline": "Coffee wtih Nadeska.",
+  "headline": "Coffee with Nadeska.",
   "_intro": "Sentence under the headline; also the default search description.",
   "intro": "Nadescafe.",
   "_author": "Optional author name for share cards. Empty uses the site name.",
